@@ -1,8 +1,8 @@
 {
-  "version": "0.2.12",
+  "version": "0.2.13",
   "minApk": "0.2.0",
-  "date": "2026-12-08T17:47:34.603Z",
-  "notes": "⏱ Fra uno scontro e l'altro hai 30 secondi pieni di preparazione (il risultato del round non li consuma più)",
+  "date": "2026-12-08T17:57:07.127Z",
+  "notes": "⚡ Gli oggetti a cariche di Fulmine (Manganello, Corrazza, Pugno, Corona) si possono dare solo a eroi Fulmine o con il suo cristallo\n🛒 La skill che aggiorna lo shop apre subito lo shop, si usa anche durante lo scontro e mostra costo 0 sugli eroi gratuiti",
   "files": [
     {
       "file_name": "assets/adam-DlLDOP8Q.glb",
@@ -85,14 +85,14 @@
       "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/aa2d1a67bdf72082dae4710238b0b1ff0b7ce12c4ce52215ff2ab5c1716971dc"
     },
     {
-      "file_name": "assets/index-BDeeHkim.js",
-      "file_hash": "0af05e1fc73157cfcbd974e8bf3d78a03e705b04e9c99264b10af4cb58d8d9f1",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/0af05e1fc73157cfcbd974e8bf3d78a03e705b04e9c99264b10af4cb58d8d9f1"
-    },
-    {
       "file_name": "assets/index-BL6wu2Kn.css",
       "file_hash": "ae0bd1fe02239e9f9bf4fe3c5d475d49edba0f3f336c4e42c97de961865e392b",
       "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/ae0bd1fe02239e9f9bf4fe3c5d475d49edba0f3f336c4e42c97de961865e392b"
+    },
+    {
+      "file_name": "assets/index-CG5wUuDB.js",
+      "file_hash": "320850b826e6766d62f4d526b6304a25a9fbeda7b3b364debd590ff8d114496c",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/320850b826e6766d62f4d526b6304a25a9fbeda7b3b364debd590ff8d114496c"
     },
     {
       "file_name": "assets/leaf-B6S7ollo.glb",
@@ -165,9 +165,9 @@
       "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/257f4010fd553a989ff7420d2878bcc0e68fd8a55c13ab45f162bf69babaf743"
     },
     {
-      "file_name": "assets/web-BJYGBqtt.js",
-      "file_hash": "2be11c3782cfd05794ccaa45eadbebdabbb2b1ba2d20d9cd8c6c087fb37a2196",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/2be11c3782cfd05794ccaa45eadbebdabbb2b1ba2d20d9cd8c6c087fb37a2196"
+      "file_name": "assets/web-CV_cy0QG.js",
+      "file_hash": "e0d001f02f4d927f47d832be0c8d208c98f980e9136afadf6eb0ab98b2302ecf",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/e0d001f02f4d927f47d832be0c8d208c98f980e9136afadf6eb0ab98b2302ecf"
     },
     {
       "file_name": "assets/zocco-DjvsnH9C.glb",
@@ -176,8 +176,8 @@
     },
     {
       "file_name": "index.html",
-      "file_hash": "dafb761da0d9f53ce9b9a9bfd2c7bea1d082176b6641fea7114654a0f3f32a58",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/dafb761da0d9f53ce9b9a9bfd2c7bea1d082176b6641fea7114654a0f3f32a58"
+      "file_hash": "6f82a227e25ca3f380a278ca4fc621f26cf45f84798c2d0387d4d4ad0aa16f9a",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/6f82a227e25ca3f380a278ca4fc621f26cf45f84798c2d0387d4d4ad0aa16f9a"
     }
   ]
 }
