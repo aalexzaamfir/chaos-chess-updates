@@ -1,8 +1,8 @@
 {
-  "version": "0.2.27",
+  "version": "0.2.28",
   "minApk": "0.2.0",
-  "date": "2026-12-08T22:40:42.056Z",
-  "notes": "Meno calore e meno lag sui telefoni (risoluzione, ombre e frame rate più leggeri). Il timer dello scontro continua a scorrere anche dopo che hai finito di combattere, finché non finiscono gli altri.",
+  "date": "2026-12-08T22:41:39.289Z",
+  "notes": "🤝 Online: gli avversari girano a rotazione, così tutti incontrano tutti, e i giocatori veri si ritrovano più spesso tra loro",
   "files": [
     {
       "file_name": "assets/adam-DlLDOP8Q.glb",
@@ -90,14 +90,14 @@
       "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/aa2d1a67bdf72082dae4710238b0b1ff0b7ce12c4ce52215ff2ab5c1716971dc"
     },
     {
+      "file_name": "assets/index-2zMaeT5m.js",
+      "file_hash": "7615e70f88fba2be3fa7ff4fe828d72d616356b0d6e2f3cd48fb6470525fbb33",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/7615e70f88fba2be3fa7ff4fe828d72d616356b0d6e2f3cd48fb6470525fbb33"
+    },
+    {
       "file_name": "assets/index-CGOcXYb_.css",
       "file_hash": "3f494ee90bfa7af1e48d65cb2e2a598385469518621b4cd547ee78e8da5f8323",
       "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/3f494ee90bfa7af1e48d65cb2e2a598385469518621b4cd547ee78e8da5f8323"
-    },
-    {
-      "file_name": "assets/index-CjN3Ls28.js",
-      "file_hash": "eb13c96dfde5ab867f06e344d978cb0df765f42d5cffd13ecc4a07dde1487343",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/eb13c96dfde5ab867f06e344d978cb0df765f42d5cffd13ecc4a07dde1487343"
     },
     {
       "file_name": "assets/leaf-B6S7ollo.glb",
@@ -180,9 +180,9 @@
       "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/78ba34e3b921706d542413ff005e12f1ba8dfb450cfd5205287ecc4bc3e6a239"
     },
     {
-      "file_name": "assets/web-CtZrrT9q.js",
-      "file_hash": "4b748f1cacf70765b006395f4f20e91b2580a0be640bac29429efc911515bfcb",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/4b748f1cacf70765b006395f4f20e91b2580a0be640bac29429efc911515bfcb"
+      "file_name": "assets/web-DLYbLsXm.js",
+      "file_hash": "ab5b35925d40fde48c92eeba61e2f64a438ab5ab6b55f4f69903502dc7206e9a",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/ab5b35925d40fde48c92eeba61e2f64a438ab5ab6b55f4f69903502dc7206e9a"
     },
     {
       "file_name": "assets/wonder-B0HKbRAx.glb",
@@ -196,8 +196,8 @@
     },
     {
       "file_name": "index.html",
-      "file_hash": "86b63a334e9ff175fefee4a010cfaedd5c7881c3cc6aed3c209a1a2544b81da9",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/86b63a334e9ff175fefee4a010cfaedd5c7881c3cc6aed3c209a1a2544b81da9"
+      "file_hash": "3f3f57a6650441f5300c23c912c5258b1001ccd21531a7b89ae1e3abf786828d",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/3f3f57a6650441f5300c23c912c5258b1001ccd21531a7b89ae1e3abf786828d"
     }
   ]
 }
