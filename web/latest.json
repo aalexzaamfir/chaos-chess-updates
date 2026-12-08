@@ -1,8 +1,8 @@
 {
-  "version": "0.2.1",
+  "version": "0.2.2",
   "minApk": "0.2.0",
-  "date": "2026-12-08T11:18:48.365Z",
-  "notes": "Resti collegato al tuo account anche chiudendo il gioco (puoi uscire dal profilo)\nMirror Device di Derpy: ora dà una copia dell'eroe a 1 stella, e l'auto deploy non lo usa più: lo usi tu quando vuoi\nPremi dei mostri: il timer non si ferma più, puoi sceglierli anche durante lo scontro o nei round dopo\nLe prossime novità arriveranno con questa notifica: tocchi Scarica e si aggiorna in background",
+  "date": "2026-12-08T11:32:26.889Z",
+  "notes": "Ora puoi spostare gli eroi dalla panchina al campo: prima la barra in basso bloccava il tocco\nGli eroi si prendono toccandoli ovunque sul corpo, non solo ai piedi\nBordi animati, bagliori dello shop e badge di nuovo animati anche sul telefono",
   "files": [
     {
       "file_name": "assets/adam-DlLDOP8Q.glb",
@@ -75,14 +75,14 @@
       "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/aa2d1a67bdf72082dae4710238b0b1ff0b7ce12c4ce52215ff2ab5c1716971dc"
     },
     {
-      "file_name": "assets/index-Bd_oZ-ei.css",
-      "file_hash": "72c31125fdc298ffda9b366944cbc6e76aba1f930760e7c09be61cacaced938b",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/72c31125fdc298ffda9b366944cbc6e76aba1f930760e7c09be61cacaced938b"
+      "file_name": "assets/index-8_EwUt6g.css",
+      "file_hash": "89de98bca2b133ee036ee5e05e51d5a933376ae6fd085262922cdf340f9f78e7",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/89de98bca2b133ee036ee5e05e51d5a933376ae6fd085262922cdf340f9f78e7"
     },
     {
-      "file_name": "assets/index-Co8-bfOr.js",
-      "file_hash": "3710371f68c0fe9c0cb871598195618e849bbf697a37124997f69170abc765dd",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/3710371f68c0fe9c0cb871598195618e849bbf697a37124997f69170abc765dd"
+      "file_name": "assets/index-DdAlfPKt.js",
+      "file_hash": "aa3b27f5d04e3124f644c2388ed71bd10db30ad98ee0ba93bed54cbe55fb0bef",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/aa3b27f5d04e3124f644c2388ed71bd10db30ad98ee0ba93bed54cbe55fb0bef"
     },
     {
       "file_name": "assets/leaf-B6S7ollo.glb",
@@ -140,9 +140,9 @@
       "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/257f4010fd553a989ff7420d2878bcc0e68fd8a55c13ab45f162bf69babaf743"
     },
     {
-      "file_name": "assets/web-CCk8xLt-.js",
-      "file_hash": "897ef3bc01875277fa01d0ffd1a467fa49b2973b2d494546cf511b9fda125a58",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/897ef3bc01875277fa01d0ffd1a467fa49b2973b2d494546cf511b9fda125a58"
+      "file_name": "assets/web-DOasCfeA.js",
+      "file_hash": "0a0178d4097e5bdd9110eff24ab2152412cbbbaf4eb468a4f39111f1e3aeb527",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/0a0178d4097e5bdd9110eff24ab2152412cbbbaf4eb468a4f39111f1e3aeb527"
     },
     {
       "file_name": "assets/zocco-DjvsnH9C.glb",
@@ -151,8 +151,8 @@
     },
     {
       "file_name": "index.html",
-      "file_hash": "19bee1cc36bfd7175bd795bce92d5350771e0b2cb96046e54bf5ddb3671c1bd0",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/19bee1cc36bfd7175bd795bce92d5350771e0b2cb96046e54bf5ddb3671c1bd0"
+      "file_hash": "c3318fc23fafeb45fd279e53d9855a8862b5f358b862ac6c37315acbf0e32a18",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/c3318fc23fafeb45fd279e53d9855a8862b5f358b862ac6c37315acbf0e32a18"
     }
   ]
 }
