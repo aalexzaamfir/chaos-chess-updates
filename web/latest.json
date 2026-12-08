@@ -1,8 +1,8 @@
 {
-  "version": "0.2.5",
+  "version": "0.2.6",
   "minApk": "0.2.0",
-  "date": "2026-12-08T13:02:23.870Z",
-  "notes": "🌸 Nuova mappa: Giardino dei Ciliegi, si sblocca raggiungendo il rango MAESTRO\nScegli la mappa nel menu eroi (Cambia eroe → Mappa)",
+  "date": "2026-12-08T13:17:11.443Z",
+  "notes": "🌐 Partite online: in Modalità attiva \"Online\" e gioca contro altri giocatori veri, in Classificata o Classica\nSi aspetta 30 secondi: se non arrivano 8 giocatori, i posti vuoti vanno ai bot\nSe ti disconnetti, il bot gioca per te finché non torni",
   "files": [
     {
       "file_name": "assets/adam-DlLDOP8Q.glb",
@@ -85,9 +85,9 @@
       "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/e25b268f49644ba93694100d5150be575888bd41369c8f8a052e03870d6070f5"
     },
     {
-      "file_name": "assets/index-DkCvqr3r.js",
-      "file_hash": "06bfe7b8c783d5f31309bb65f673ff413f2cbbc10acba1026f64d71868d2906c",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/06bfe7b8c783d5f31309bb65f673ff413f2cbbc10acba1026f64d71868d2906c"
+      "file_name": "assets/index-Bae4U6wz.js",
+      "file_hash": "a3fa376abe414edb1f7dae4a8d9fd7182be77b6ef520298bea4af7cb2aa569e0",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/a3fa376abe414edb1f7dae4a8d9fd7182be77b6ef520298bea4af7cb2aa569e0"
     },
     {
       "file_name": "assets/leaf-B6S7ollo.glb",
@@ -150,9 +150,9 @@
       "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/257f4010fd553a989ff7420d2878bcc0e68fd8a55c13ab45f162bf69babaf743"
     },
     {
-      "file_name": "assets/web-DTx7_Zap.js",
-      "file_hash": "6cb36624532ab4938b518e2756532f253f52b4e8b307bffe2e3459349201cd4e",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/6cb36624532ab4938b518e2756532f253f52b4e8b307bffe2e3459349201cd4e"
+      "file_name": "assets/web-a87WNo02.js",
+      "file_hash": "208277cfb49e0a9dc3410782b5ed778a2d10623d02f41320bccbc9dcc8042115",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/208277cfb49e0a9dc3410782b5ed778a2d10623d02f41320bccbc9dcc8042115"
     },
     {
       "file_name": "assets/zocco-DjvsnH9C.glb",
@@ -161,8 +161,8 @@
     },
     {
       "file_name": "index.html",
-      "file_hash": "a7a995f2d859e839b69b8de0bf94a8222c8b14ce3bf29d3ffcf820ede5e23139",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/a7a995f2d859e839b69b8de0bf94a8222c8b14ce3bf29d3ffcf820ede5e23139"
+      "file_hash": "452976bb98b3cf451026d55382a169ad0646c7e011df03427f9430a1a04b467d",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/452976bb98b3cf451026d55382a169ad0646c7e011df03427f9430a1a04b467d"
     }
   ]
 }
