@@ -1,8 +1,8 @@
 {
-  "version": "0.2.30",
+  "version": "0.2.31",
   "minApk": "0.2.0",
-  "date": "2026-12-08T23:05:49.374Z",
-  "notes": "Interfaccia in partita ancora più fedele al design: menu laterali alla distanza giusta dai bordi, tendina delle sinergie lunga, lista giocatori più larga e tasti con le misure esatte.",
+  "date": "2026-12-08T23:13:11.455Z",
+  "notes": "Interfaccia in partita ancora più fedele al design: menu laterali alla distanza giusta dai bordi, tendina delle sinergie lunga, lista giocatori più larga e tasti con le misure esatte.\nHome ridisegnata nello stile dell'HUD: pillole di vetro per profilo e valute, banner eventi con titolo dentro, barra XP leggibile, pulsanti più chiari e barra inferiore rifatta.\nNuove abilità per 16 eroi, con effetti di fuoco e ghiaccio: esplosioni con bruciatura, congelamenti, frecce infuocate o gelide e scudi.\nLa foto profilo ora la vedono tutti i giocatori (nelle partite online e nelle liste).\nDue nuovi bordi avatar animati, Anello Infernale e Gelo Eterno, che l'admin può regalare.\nGestionale riordinato: menu a gruppi e ricerca.",
   "files": [
     {
       "file_name": "assets/adam-DlLDOP8Q.glb",
@@ -90,14 +90,14 @@
       "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/aa2d1a67bdf72082dae4710238b0b1ff0b7ce12c4ce52215ff2ab5c1716971dc"
     },
     {
-      "file_name": "assets/index-DGiKM-Gi.css",
-      "file_hash": "864cf7e8073bcba2e1ac981771fb25e0df9294bf0ecb2429dd8524dae04af8cd",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/864cf7e8073bcba2e1ac981771fb25e0df9294bf0ecb2429dd8524dae04af8cd"
+      "file_name": "assets/index-DDnl6Ced.css",
+      "file_hash": "83aebe164dbf979d0fc92290b770602d9529dd39a4497c82ac3c564e88c88766",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/83aebe164dbf979d0fc92290b770602d9529dd39a4497c82ac3c564e88c88766"
     },
     {
-      "file_name": "assets/index-UIEzyavW.js",
-      "file_hash": "a56894c2668fa55e0c489cee4556cb9e26d1e3b4897787ea02f0b0ea5854897e",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/a56894c2668fa55e0c489cee4556cb9e26d1e3b4897787ea02f0b0ea5854897e"
+      "file_name": "assets/index-Dggfgwez.js",
+      "file_hash": "b2e0be0e9e5c7691f6ff9b49b6a86ab3df626c96e6206bf5b881cbfa26fe21ce",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/b2e0be0e9e5c7691f6ff9b49b6a86ab3df626c96e6206bf5b881cbfa26fe21ce"
     },
     {
       "file_name": "assets/leaf-B6S7ollo.glb",
@@ -180,9 +180,9 @@
       "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/78ba34e3b921706d542413ff005e12f1ba8dfb450cfd5205287ecc4bc3e6a239"
     },
     {
-      "file_name": "assets/web-BZxc2tpK.js",
-      "file_hash": "039ee3137e1870b6fac90ed525bb3942bd5e2becce5d26885637e3ef7a4b50c3",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/039ee3137e1870b6fac90ed525bb3942bd5e2becce5d26885637e3ef7a4b50c3"
+      "file_name": "assets/web-CZnbUGcB.js",
+      "file_hash": "e686c07ba314c018d1cbcf77dc12989df556a5f6b7196a6211161f9ee23aa81d",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/e686c07ba314c018d1cbcf77dc12989df556a5f6b7196a6211161f9ee23aa81d"
     },
     {
       "file_name": "assets/wonder-B0HKbRAx.glb",
@@ -196,8 +196,8 @@
     },
     {
       "file_name": "index.html",
-      "file_hash": "d828b3c794d7536e16e635529f2848074b1d94875a7a0ccd63ebfbc0118a6f2d",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/d828b3c794d7536e16e635529f2848074b1d94875a7a0ccd63ebfbc0118a6f2d"
+      "file_hash": "08410e62af8aa0dcad9f76120527de58bdb5789d9700e70610bd8f4244071e98",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/08410e62af8aa0dcad9f76120527de58bdb5789d9700e70610bd8f4244071e98"
     }
   ]
 }
