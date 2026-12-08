@@ -1,8 +1,8 @@
 {
-  "version": "0.2.16",
+  "version": "0.2.17",
   "minApk": "0.2.0",
-  "date": "2026-12-08T18:32:30.313Z",
-  "notes": "Progressi nel cloud: entrando con la stessa email ritrovi livello, monete, rango e comandanti su Mac, iPhone e Android.",
+  "date": "2026-12-08T18:57:06.312Z",
+  "notes": "Progressi nel cloud: corretto il cambio account, ora ogni account tiene i propri dati e non vengono più mescolati.",
   "files": [
     {
       "file_name": "assets/adam-DlLDOP8Q.glb",
@@ -85,14 +85,14 @@
       "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/aa2d1a67bdf72082dae4710238b0b1ff0b7ce12c4ce52215ff2ab5c1716971dc"
     },
     {
-      "file_name": "assets/index-B0OfmFYa.js",
-      "file_hash": "da1de39b43c7f44d91ed75e19789a7fe0874b7f3ca4713e087473bcf0da342d3",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/da1de39b43c7f44d91ed75e19789a7fe0874b7f3ca4713e087473bcf0da342d3"
-    },
-    {
       "file_name": "assets/index-BL6wu2Kn.css",
       "file_hash": "ae0bd1fe02239e9f9bf4fe3c5d475d49edba0f3f336c4e42c97de961865e392b",
       "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/ae0bd1fe02239e9f9bf4fe3c5d475d49edba0f3f336c4e42c97de961865e392b"
+    },
+    {
+      "file_name": "assets/index-I6Pnb00O.js",
+      "file_hash": "e23afe60e040c93dd27525f21a884e76a9605eedd13d4927062e9903e88aaf10",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/e23afe60e040c93dd27525f21a884e76a9605eedd13d4927062e9903e88aaf10"
     },
     {
       "file_name": "assets/leaf-B6S7ollo.glb",
@@ -165,9 +165,9 @@
       "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/257f4010fd553a989ff7420d2878bcc0e68fd8a55c13ab45f162bf69babaf743"
     },
     {
-      "file_name": "assets/web-HrdCcryc.js",
-      "file_hash": "5d7d548bccb2ce6bf738c690e6b5179155350d80ab68284df11f4d5710e12346",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/5d7d548bccb2ce6bf738c690e6b5179155350d80ab68284df11f4d5710e12346"
+      "file_name": "assets/web-hDNXIcol.js",
+      "file_hash": "47b6d39eca38a12445f90a5076997eca756b44274cff436e9ac96a52f7ac5370",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/47b6d39eca38a12445f90a5076997eca756b44274cff436e9ac96a52f7ac5370"
     },
     {
       "file_name": "assets/zocco-DjvsnH9C.glb",
@@ -176,8 +176,8 @@
     },
     {
       "file_name": "index.html",
-      "file_hash": "8c6d4df1eaaab8c0bfac464285f160393bfe9317ae7b41730c8c1d08d6ef05af",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/8c6d4df1eaaab8c0bfac464285f160393bfe9317ae7b41730c8c1d08d6ef05af"
+      "file_hash": "8203fea346148114f8d0d7936f88368cf0d1cea1680da92e099060c8f1e3048f",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/8203fea346148114f8d0d7936f88368cf0d1cea1680da92e099060c8f1e3048f"
     }
   ]
 }
