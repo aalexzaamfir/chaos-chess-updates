@@ -1,8 +1,8 @@
 {
-  "version": "0.2.25",
+  "version": "0.2.26",
   "minApk": "0.2.0",
-  "date": "2026-12-08T21:01:29.144Z",
-  "notes": "Nuovi eroi: Wonder (Fulmine, Arciere, costo 2) con pioggia di petali e polline che dà mana agli alleati vicini, e Shark (Shinigami, Guerriero, costo 3) con un morso che sbalza in aria i nemici.",
+  "date": "2026-12-08T21:45:42.945Z",
+  "notes": "Riky: la cura della sua abilità scende dal 20% all'8% dei PV massimi (si rigenerava troppo).",
   "files": [
     {
       "file_name": "assets/adam-DlLDOP8Q.glb",
@@ -95,9 +95,9 @@
       "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/3f494ee90bfa7af1e48d65cb2e2a598385469518621b4cd547ee78e8da5f8323"
     },
     {
-      "file_name": "assets/index-DgFgbW3n.js",
-      "file_hash": "078ae727c4f8d3641b180536a5cfec396a6381af69c8d566879b649a70ef0c9e",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/078ae727c4f8d3641b180536a5cfec396a6381af69c8d566879b649a70ef0c9e"
+      "file_name": "assets/index-DBfhIp-9.js",
+      "file_hash": "69d4904a868e6e69642598df455973b7b2e9b244fef044c1b73dc4faf900359d",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/69d4904a868e6e69642598df455973b7b2e9b244fef044c1b73dc4faf900359d"
     },
     {
       "file_name": "assets/leaf-B6S7ollo.glb",
@@ -180,9 +180,9 @@
       "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/78ba34e3b921706d542413ff005e12f1ba8dfb450cfd5205287ecc4bc3e6a239"
     },
     {
-      "file_name": "assets/web-iT1VFrpX.js",
-      "file_hash": "0bad378ad39e16a6a84f0fbfb5e314e8ba38f2bc07da7ea6fd2e39cecd69414c",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/0bad378ad39e16a6a84f0fbfb5e314e8ba38f2bc07da7ea6fd2e39cecd69414c"
+      "file_name": "assets/web-CfcLub01.js",
+      "file_hash": "c8cd164de96c0f01e4a297b039606e687aa50bbb0b0061e80d885ace3d904a47",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/c8cd164de96c0f01e4a297b039606e687aa50bbb0b0061e80d885ace3d904a47"
     },
     {
       "file_name": "assets/wonder-B0HKbRAx.glb",
@@ -196,8 +196,8 @@
     },
     {
       "file_name": "index.html",
-      "file_hash": "1a46892cfeff07dd96a36e9c4f923a0e5cb9f5a2c0c4a7821e537d302461b1e3",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/1a46892cfeff07dd96a36e9c4f923a0e5cb9f5a2c0c4a7821e537d302461b1e3"
+      "file_hash": "83ac56eb6fc0ecc877df75afe4e5ff411bbb3f2cac9c050a12a8e939ff2f5482",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/83ac56eb6fc0ecc877df75afe4e5ff411bbb3f2cac9c050a12a8e939ff2f5482"
     }
   ]
 }
