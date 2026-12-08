@@ -1,8 +1,8 @@
 {
-  "version": "0.2.14",
+  "version": "0.2.15",
   "minApk": "0.2.0",
-  "date": "2026-12-08T18:16:13.831Z",
-  "notes": "Comandante dello shop (Alex): la skill ora ha 3 usi a ogni livello (fin dal livello 1) e offre due eroi gratis. Vale per Android e iPhone.",
+  "date": "2026-12-08T18:20:51.735Z",
+  "notes": "Comandante dello shop (Alex): gli usi della skill sono uno per ogni livello raggiunto (livello 3 = 3 usi). Restano due eroi gratis.",
   "files": [
     {
       "file_name": "assets/adam-DlLDOP8Q.glb",
@@ -90,9 +90,9 @@
       "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/ae0bd1fe02239e9f9bf4fe3c5d475d49edba0f3f336c4e42c97de961865e392b"
     },
     {
-      "file_name": "assets/index-DTTSNuCh.js",
-      "file_hash": "c343f5af1479241eac1414c0957858c34bedb7eece7360e56f1786a8f4a72f5c",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/c343f5af1479241eac1414c0957858c34bedb7eece7360e56f1786a8f4a72f5c"
+      "file_name": "assets/index-C4YT5yvX.js",
+      "file_hash": "092af8ead44e49957ea82bd31b3d660c2a32fc49f31a3d2056bc188d1f974996",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/092af8ead44e49957ea82bd31b3d660c2a32fc49f31a3d2056bc188d1f974996"
     },
     {
       "file_name": "assets/leaf-B6S7ollo.glb",
@@ -165,9 +165,9 @@
       "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/257f4010fd553a989ff7420d2878bcc0e68fd8a55c13ab45f162bf69babaf743"
     },
     {
-      "file_name": "assets/web-Ba44bstW.js",
-      "file_hash": "483a0a7ed27fc3652732008dee5e96c532a102618531db7ce9e3f4ab2b46f495",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/483a0a7ed27fc3652732008dee5e96c532a102618531db7ce9e3f4ab2b46f495"
+      "file_name": "assets/web-SQcfrg0h.js",
+      "file_hash": "e1a7a41bf3a243c12f83fe47f44078c43f853e5ebcbd6b5554fad5862157ec50",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/e1a7a41bf3a243c12f83fe47f44078c43f853e5ebcbd6b5554fad5862157ec50"
     },
     {
       "file_name": "assets/zocco-DjvsnH9C.glb",
@@ -176,8 +176,8 @@
     },
     {
       "file_name": "index.html",
-      "file_hash": "245c74d399c3954ec6ad9f4ad9ea4c5903a0cf1c8f3aad78cb20329c16ce86f1",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/245c74d399c3954ec6ad9f4ad9ea4c5903a0cf1c8f3aad78cb20329c16ce86f1"
+      "file_hash": "771eb47fa99c150f635064980bfb3eb9b464d5a82eda64db13274358ea5cd1fe",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/771eb47fa99c150f635064980bfb3eb9b464d5a82eda64db13274358ea5cd1fe"
     }
   ]
 }
