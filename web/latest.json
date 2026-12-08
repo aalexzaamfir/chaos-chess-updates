@@ -1,8 +1,8 @@
 {
-  "version": "0.2.20",
+  "version": "0.2.21",
   "minApk": "0.2.0",
-  "date": "2026-12-08T20:07:14.729Z",
-  "notes": "Nuovi eroi: Vexana (Ghoul, Arciere, costo 4) con frecce di sangue e vampirismo, e Canna (Fulmine, Mago, costo 1) con una nube di fumo velenosa.",
+  "date": "2026-12-08T20:16:57.671Z",
+  "notes": "Account e regali: con l'accesso email i progressi sono gli stessi su ogni dispositivo (un dispositivo mai collegato tiene i suoi se ha più partite). Per l'admin, il gestionale parte dall'ultima patch pubblicata anche su un nuovo dispositivo, e prima di pubblicare avvisa se un altro dispositivo ha pubblicato dopo (così i regali e le modifiche non si cancellano a vicenda).",
   "files": [
     {
       "file_name": "assets/adam-DlLDOP8Q.glb",
@@ -95,9 +95,9 @@
       "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/ae0bd1fe02239e9f9bf4fe3c5d475d49edba0f3f336c4e42c97de961865e392b"
     },
     {
-      "file_name": "assets/index-BwA5eLKq.js",
-      "file_hash": "adcec2455b31627197bba3a8b316262404b230541cd6a77a61bf425db6ebe05d",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/adcec2455b31627197bba3a8b316262404b230541cd6a77a61bf425db6ebe05d"
+      "file_name": "assets/index-BnLnKPeq.js",
+      "file_hash": "b01cffb2d406d5d238ecef7eed285f2ef876ec2015ad358aeae67f0be8173644",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/b01cffb2d406d5d238ecef7eed285f2ef876ec2015ad358aeae67f0be8173644"
     },
     {
       "file_name": "assets/leaf-B6S7ollo.glb",
@@ -175,9 +175,9 @@
       "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/78ba34e3b921706d542413ff005e12f1ba8dfb450cfd5205287ecc4bc3e6a239"
     },
     {
-      "file_name": "assets/web-Br4JjRRm.js",
-      "file_hash": "e32bac1520abfeff615f7a04ec635e6d434783588c2b72dc26691653d8f1b351",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/e32bac1520abfeff615f7a04ec635e6d434783588c2b72dc26691653d8f1b351"
+      "file_name": "assets/web-B4iyYhbS.js",
+      "file_hash": "e76d7ca04ea96fc79194bbb452f9510e9216d02a87a6a76597e7a163d2233b84",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/e76d7ca04ea96fc79194bbb452f9510e9216d02a87a6a76597e7a163d2233b84"
     },
     {
       "file_name": "assets/zocco-DjvsnH9C.glb",
@@ -186,8 +186,8 @@
     },
     {
       "file_name": "index.html",
-      "file_hash": "d17518c1778cb2fab5f44bbaf2f7e005d541f55c434e545f81a5bfd8d4d296f6",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/d17518c1778cb2fab5f44bbaf2f7e005d541f55c434e545f81a5bfd8d4d296f6"
+      "file_hash": "20a8dd4b5d5e88511182571196dccab0d0000a98d606a147b2ffd897a3e61bc0",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/20a8dd4b5d5e88511182571196dccab0d0000a98d606a147b2ffd897a3e61bc0"
     }
   ]
 }
