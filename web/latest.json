@@ -1,8 +1,8 @@
 {
-  "version": "0.2.7",
-  "minApk": "0.2.0",
-  "date": "2026-12-08T17:04:04.964Z",
-  "notes": "🃏 Nuovo round delle carte: 60 secondi per scegliere una carta con un'abilità per tutta la partita (blu, viola, oro), con un solo reroll\n🎨 Nuova interfaccia in partita: round e timer in alto, sinergie e zaino a sinistra, shop in basso a destra, giocatori a destra\n⏱ Scontri più lunghi (massimo 60 secondi) con acceleratore negli ultimi 10\n🎒 Durante lo scontro puoi vedere le info degli eroi e prenotare oggetti: valgono dal round dopo\n⭐ Notifica \"eroe a N stelle\" accanto al nome del giocatore, una alla volta",
+  "version": "0.2.8",
+  "minApk": "0.2.7",
+  "date": "2026-12-08T17:17:58.607Z",
+  "notes": "⚖️ Sinergie riequilibrate: Fulmine molto più forte, Shinigami e Titano ritoccati\n🧹 Niente più notifica con il nome dell'avversario all'inizio dello scontro",
   "files": [
     {
       "file_name": "assets/adam-DlLDOP8Q.glb",
@@ -90,9 +90,9 @@
       "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/ae0bd1fe02239e9f9bf4fe3c5d475d49edba0f3f336c4e42c97de961865e392b"
     },
     {
-      "file_name": "assets/index-Cidpfygp.js",
-      "file_hash": "554a36b7c0ad3d3335122ca49345f4ee7236fc9b674a2ab2c49654a9df40e6b6",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/554a36b7c0ad3d3335122ca49345f4ee7236fc9b674a2ab2c49654a9df40e6b6"
+      "file_name": "assets/index-CDUvG6X1.js",
+      "file_hash": "331dad23057ff05f7adadc39ac8b014ee2171ef14c79fa38036cd81991f140a0",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/331dad23057ff05f7adadc39ac8b014ee2171ef14c79fa38036cd81991f140a0"
     },
     {
       "file_name": "assets/leaf-B6S7ollo.glb",
@@ -165,9 +165,9 @@
       "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/257f4010fd553a989ff7420d2878bcc0e68fd8a55c13ab45f162bf69babaf743"
     },
     {
-      "file_name": "assets/web-DyAFbuuU.js",
-      "file_hash": "c62752b457c965b8f51a14f8ae557698d228b820725ce171c833a35aeeefa6f3",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/c62752b457c965b8f51a14f8ae557698d228b820725ce171c833a35aeeefa6f3"
+      "file_name": "assets/web-B1GCHOhE.js",
+      "file_hash": "4d3bc12a15e3f95a3d45406b2b689b3834e54a5b92dc112b2b91b6400ce8f6df",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/4d3bc12a15e3f95a3d45406b2b689b3834e54a5b92dc112b2b91b6400ce8f6df"
     },
     {
       "file_name": "assets/zocco-DjvsnH9C.glb",
@@ -176,8 +176,8 @@
     },
     {
       "file_name": "index.html",
-      "file_hash": "0303bcc9d1547d95fe6895d13e61221aec5267fc09fdba140d97dfc96bc8f5f8",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/0303bcc9d1547d95fe6895d13e61221aec5267fc09fdba140d97dfc96bc8f5f8"
+      "file_hash": "24c6bc180f2dfdefda69314726669f9ca3acc30e21b4e27d41c641660a0b5e10",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/24c6bc180f2dfdefda69314726669f9ca3acc30e21b4e27d41c641660a0b5e10"
     }
   ]
 }
