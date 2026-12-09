@@ -1,8 +1,8 @@
 {
-  "version": "0.2.35",
+  "version": "0.2.36",
   "minApk": "0.2.0",
-  "date": "2026-12-09T11:12:48.843Z",
-  "notes": "🌐 Premendo Classica o Classificata il gioco ti chiede se vuoi giocare online\nOnline si cercano giocatori per 15 secondi, poi i posti vuoti vanno ai bot",
+  "date": "2026-12-09T11:26:31.310Z",
+  "notes": "🏠 Home rifatta come nel disegno: tutto più grande, diamante dorato per le partite, note di patch dal pallino giallo\n🏆 Con Classificata attiva vedi il tuo rango con le stelle animate; a fine partita una finestra mostra le stelle guadagnate e le promozioni\n🛒 Nel Negozio i comandanti si vedono con il loro modello\n🎁 Nuovi eventi creati dal gestionale, posta con scadenza dei regali\n⚔️ Niente Vendi durante lo scontro, info dei nemici visibili, slot borsa accanto all'eroe",
   "files": [
     {
       "file_name": "assets/adam-DlLDOP8Q.glb",
@@ -100,14 +100,14 @@
       "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/aa2d1a67bdf72082dae4710238b0b1ff0b7ce12c4ce52215ff2ab5c1716971dc"
     },
     {
-      "file_name": "assets/index-BZbkgaIj.js",
-      "file_hash": "fba234e99be86e592439d9a7b163218b89f933f1a033cde44934d2eb19b58c92",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/fba234e99be86e592439d9a7b163218b89f933f1a033cde44934d2eb19b58c92"
+      "file_name": "assets/index-DD8bvO4L.css",
+      "file_hash": "58dcd8c71d6d8a2598eb00e6fabd726486e396d792f4727663ad9741b9b6ead7",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/58dcd8c71d6d8a2598eb00e6fabd726486e396d792f4727663ad9741b9b6ead7"
     },
     {
-      "file_name": "assets/index-DLfbuOwJ.css",
-      "file_hash": "f0ffa602e7dd661b678b4ea7117c344265284eb0e256d996cb3d11d82d2c92cb",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/f0ffa602e7dd661b678b4ea7117c344265284eb0e256d996cb3d11d82d2c92cb"
+      "file_name": "assets/index-j_ljuGOV.js",
+      "file_hash": "830be2cf44967b3d324181ba73ed063cf83aeb4d2f7894d0c14034b9aa4a06c9",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/830be2cf44967b3d324181ba73ed063cf83aeb4d2f7894d0c14034b9aa4a06c9"
     },
     {
       "file_name": "assets/leaf-B6S7ollo.glb",
@@ -190,9 +190,9 @@
       "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/78ba34e3b921706d542413ff005e12f1ba8dfb450cfd5205287ecc4bc3e6a239"
     },
     {
-      "file_name": "assets/web-DHF7Vi2d.js",
-      "file_hash": "f166513d15acd5f0263ecd3780922dcdccddfefd129dcd620454b511d3c84056",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/f166513d15acd5f0263ecd3780922dcdccddfefd129dcd620454b511d3c84056"
+      "file_name": "assets/web-Be5Ehl33.js",
+      "file_hash": "2e179118d0d7d0a5b1ae4ca1c360ec92e59d4110fc9b3c5bbbf035c349d65f42",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/2e179118d0d7d0a5b1ae4ca1c360ec92e59d4110fc9b3c5bbbf035c349d65f42"
     },
     {
       "file_name": "assets/wonder-B0HKbRAx.glb",
@@ -206,8 +206,8 @@
     },
     {
       "file_name": "index.html",
-      "file_hash": "c857c199a1406363a5fe457db4d22bb55c2dcf40d8aad285eaf4c05a05768b68",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/c857c199a1406363a5fe457db4d22bb55c2dcf40d8aad285eaf4c05a05768b68"
+      "file_hash": "68f913d1937a8ac7eaab8e17a8e773f997ac0bccd22c924f06a23769a7ea996f",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/68f913d1937a8ac7eaab8e17a8e773f997ac0bccd22c924f06a23769a7ea996f"
     }
   ]
 }
