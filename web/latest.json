@@ -1,9 +1,9 @@
 {
-  "version": "0.2.45",
+  "version": "0.2.46",
   "minApk": "0.2.0",
   "minDesktop": 1,
-  "date": "2026-12-09T19:10:30.155Z",
-  "notes": "👤 Profilo su telefono più ordinato e Storia rifatta, con MVP solo quando è meritato\n🔥 Nuovo bordo avatar animato: Corona di Fiamme\n⚔️ In partita: chat accanto al livello, danno come numero e gioco più leggero\n👑 Badge GM dorato per i collaboratori dello staff\n🎁 Risorse e regali dello staff arrivano subito\n📜 Note di patch più chiare, visibili appena esce una nuova patch",
+  "date": "2026-12-09T19:28:31.848Z",
+  "notes": "🧙 Eroi in campo più piccoli: crescono un po' a 2 e a 3 stelle\n❤️ Barre vita, stelle e oggetti più piccole e sottili",
   "files": [
     {
       "file_name": "assets/adam-DlLDOP8Q.glb",
@@ -106,14 +106,14 @@
       "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/aa2d1a67bdf72082dae4710238b0b1ff0b7ce12c4ce52215ff2ab5c1716971dc"
     },
     {
-      "file_name": "assets/index-82qDL2z2.js",
-      "file_hash": "89908d1e4c3cf476618a18984afe4eca536f2a674bd8924053686617e258a1cd",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/89908d1e4c3cf476618a18984afe4eca536f2a674bd8924053686617e258a1cd"
-    },
-    {
       "file_name": "assets/index-Co2lVWaw.css",
       "file_hash": "c565f574fff9550c3ea0dca3b8c9bf8b99256dc6848aad062f52a5e1eb440f47",
       "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/c565f574fff9550c3ea0dca3b8c9bf8b99256dc6848aad062f52a5e1eb440f47"
+    },
+    {
+      "file_name": "assets/index-V9Gub1ij.js",
+      "file_hash": "503c24dbf2ab5d8799f3b33f1240644a7405857c6563835c5f67846ad7ea9431",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/503c24dbf2ab5d8799f3b33f1240644a7405857c6563835c5f67846ad7ea9431"
     },
     {
       "file_name": "assets/leaf-B6S7ollo.glb",
@@ -196,9 +196,9 @@
       "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/78ba34e3b921706d542413ff005e12f1ba8dfb450cfd5205287ecc4bc3e6a239"
     },
     {
-      "file_name": "assets/web-CNTrgDbz.js",
-      "file_hash": "22bd28291562fd3f85b9bdd07e465feef161cb890967a34fa319d59ea372e0d1",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/22bd28291562fd3f85b9bdd07e465feef161cb890967a34fa319d59ea372e0d1"
+      "file_name": "assets/web-DiqYwLvN.js",
+      "file_hash": "b4384f74cab44c2ccff470dea4389428289d10e7d8317326390fb0fb2fa290c1",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/b4384f74cab44c2ccff470dea4389428289d10e7d8317326390fb0fb2fa290c1"
     },
     {
       "file_name": "assets/wonder-B0HKbRAx.glb",
@@ -212,8 +212,8 @@
     },
     {
       "file_name": "index.html",
-      "file_hash": "e07f9a498c6cf74cd2ee33acbef991d016effd514a1d41be617013eb9ebae95b",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/e07f9a498c6cf74cd2ee33acbef991d016effd514a1d41be617013eb9ebae95b"
+      "file_hash": "b234f8767d750412cab198ea78f97639ad763b61a7f4088fd35a9188817cc4cb",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/b234f8767d750412cab198ea78f97639ad763b61a7f4088fd35a9188817cc4cb"
     }
   ]
 }
