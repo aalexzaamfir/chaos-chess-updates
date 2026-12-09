@@ -1,8 +1,8 @@
 {
-  "version": "0.2.33",
+  "version": "0.2.34",
   "minApk": "0.2.0",
-  "date": "2026-12-09T09:41:27.631Z",
-  "notes": "Nuovo sfondo della home (hangar con effetto lamincard dorato), più leggero del vecchio ambiente 3D. Il comandante è più grande e sta sulla piattaforma: toccalo per scegliere un altro comandante. Nella scelta i comandanti sono più grandi.",
+  "date": "2026-12-09T09:54:18.260Z",
+  "notes": "Nuovo bordo avatar animato: Fiamma Ardente. Si sblocca dopo 100 partite completate (o in regalo).",
   "files": [
     {
       "file_name": "assets/adam-DlLDOP8Q.glb",
@@ -33,6 +33,11 @@
       "file_name": "assets/biblioteca-CoIVTSVD.jpg",
       "file_hash": "653826a9130aadc7bd48ac94c46648e649091f8ed4b60eb2f711962d62461ca4",
       "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/653826a9130aadc7bd48ac94c46648e649091f8ed4b60eb2f711962d62461ca4"
+    },
+    {
+      "file_name": "assets/blazing-flame-0ApOgVv8.webp",
+      "file_hash": "ea3d75513f09635a92c91443aaa90a881cebde67170f1f9d2d80f4c6ef4089ba",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/ea3d75513f09635a92c91443aaa90a881cebde67170f1f9d2d80f4c6ef4089ba"
     },
     {
       "file_name": "assets/canna-CvBOx4eO.glb",
@@ -95,14 +100,14 @@
       "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/aa2d1a67bdf72082dae4710238b0b1ff0b7ce12c4ce52215ff2ab5c1716971dc"
     },
     {
-      "file_name": "assets/index-CL2XEPDN.js",
-      "file_hash": "f8e7742c84c24b43f26eaf9257a73f0732e8041e17427e021a9ee519a7ec50fb",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/f8e7742c84c24b43f26eaf9257a73f0732e8041e17427e021a9ee519a7ec50fb"
+      "file_name": "assets/index-B5JbFVpe.js",
+      "file_hash": "349f852a50c5876302de464c996223c0a41db4e00d54142e499bb5ceda27fc42",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/349f852a50c5876302de464c996223c0a41db4e00d54142e499bb5ceda27fc42"
     },
     {
-      "file_name": "assets/index-DYw5TCsH.css",
-      "file_hash": "65ee9b6bb822dbde0d7850eb2dc474dffa67ec6e79e0d45c3e7ec9b52065347f",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/65ee9b6bb822dbde0d7850eb2dc474dffa67ec6e79e0d45c3e7ec9b52065347f"
+      "file_name": "assets/index-DLfbuOwJ.css",
+      "file_hash": "f0ffa602e7dd661b678b4ea7117c344265284eb0e256d996cb3d11d82d2c92cb",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/f0ffa602e7dd661b678b4ea7117c344265284eb0e256d996cb3d11d82d2c92cb"
     },
     {
       "file_name": "assets/leaf-B6S7ollo.glb",
@@ -185,9 +190,9 @@
       "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/78ba34e3b921706d542413ff005e12f1ba8dfb450cfd5205287ecc4bc3e6a239"
     },
     {
-      "file_name": "assets/web-C0ifKDDS.js",
-      "file_hash": "c908216b0366a6e3799013f85557839703ed5de0c89be0b3fee69bf428636422",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/c908216b0366a6e3799013f85557839703ed5de0c89be0b3fee69bf428636422"
+      "file_name": "assets/web-DlAc2IEA.js",
+      "file_hash": "d42b6a55d967e1cb0c9d4624db2272cd9e889493ac3da15dcd6b047b0c3e5a08",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/d42b6a55d967e1cb0c9d4624db2272cd9e889493ac3da15dcd6b047b0c3e5a08"
     },
     {
       "file_name": "assets/wonder-B0HKbRAx.glb",
@@ -201,8 +206,8 @@
     },
     {
       "file_name": "index.html",
-      "file_hash": "aa2792c55f467f79b13dc1ff530410c75e18144fd9fe69e62bd32dc143c51802",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/aa2792c55f467f79b13dc1ff530410c75e18144fd9fe69e62bd32dc143c51802"
+      "file_hash": "32d97ef0a46c979726605909d5fb8a4bcd723f52f5b84e3031193b33eb7d4e4d",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/32d97ef0a46c979726605909d5fb8a4bcd723f52f5b84e3031193b33eb7d4e4d"
     }
   ]
 }
