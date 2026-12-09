@@ -1,7 +1,7 @@
 {
-  "version": "0.2.41",
+  "version": "0.2.42",
   "minApk": "0.2.0",
-  "date": "2026-12-09T14:33:37.317Z",
+  "date": "2026-12-09T14:33:53.916Z",
   "notes": "👤 Profilo e Storia nuovi, con badge MVP\n🎒 Borsa, banner skill, danno in tempo reale, serie da 3 e sinergia 6/6\n🏆 Nuovo MVP: posizione, round vinti, danni, eliminazioni e serie\n💰 Nuove formule di oro (malus per il round perso) e danno\n💬 Chat in home e in partita, tasto Segnala a fine partita\n📬 Regali e messaggi in posta subito\n⛔ Sospensioni per Classica e Classificata\n🗺️ Mappe nuove con sfondo lamincard\n🔄 Aggiornamento obbligatorio",
   "files": [
     {
