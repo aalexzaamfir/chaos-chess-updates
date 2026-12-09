@@ -1,8 +1,8 @@
 {
-  "version": "0.2.34",
+  "version": "0.2.35",
   "minApk": "0.2.0",
-  "date": "2026-12-09T09:54:18.260Z",
-  "notes": "Nuovo bordo avatar animato: Fiamma Ardente. Si sblocca dopo 100 partite completate (o in regalo).",
+  "date": "2026-12-09T11:12:48.843Z",
+  "notes": "🌐 Premendo Classica o Classificata il gioco ti chiede se vuoi giocare online\nOnline si cercano giocatori per 15 secondi, poi i posti vuoti vanno ai bot",
   "files": [
     {
       "file_name": "assets/adam-DlLDOP8Q.glb",
@@ -100,9 +100,9 @@
       "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/aa2d1a67bdf72082dae4710238b0b1ff0b7ce12c4ce52215ff2ab5c1716971dc"
     },
     {
-      "file_name": "assets/index-B5JbFVpe.js",
-      "file_hash": "349f852a50c5876302de464c996223c0a41db4e00d54142e499bb5ceda27fc42",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/349f852a50c5876302de464c996223c0a41db4e00d54142e499bb5ceda27fc42"
+      "file_name": "assets/index-BZbkgaIj.js",
+      "file_hash": "fba234e99be86e592439d9a7b163218b89f933f1a033cde44934d2eb19b58c92",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/fba234e99be86e592439d9a7b163218b89f933f1a033cde44934d2eb19b58c92"
     },
     {
       "file_name": "assets/index-DLfbuOwJ.css",
@@ -190,9 +190,9 @@
       "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/78ba34e3b921706d542413ff005e12f1ba8dfb450cfd5205287ecc4bc3e6a239"
     },
     {
-      "file_name": "assets/web-DlAc2IEA.js",
-      "file_hash": "d42b6a55d967e1cb0c9d4624db2272cd9e889493ac3da15dcd6b047b0c3e5a08",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/d42b6a55d967e1cb0c9d4624db2272cd9e889493ac3da15dcd6b047b0c3e5a08"
+      "file_name": "assets/web-DHF7Vi2d.js",
+      "file_hash": "f166513d15acd5f0263ecd3780922dcdccddfefd129dcd620454b511d3c84056",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/f166513d15acd5f0263ecd3780922dcdccddfefd129dcd620454b511d3c84056"
     },
     {
       "file_name": "assets/wonder-B0HKbRAx.glb",
@@ -206,8 +206,8 @@
     },
     {
       "file_name": "index.html",
-      "file_hash": "32d97ef0a46c979726605909d5fb8a4bcd723f52f5b84e3031193b33eb7d4e4d",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/32d97ef0a46c979726605909d5fb8a4bcd723f52f5b84e3031193b33eb7d4e4d"
+      "file_hash": "c857c199a1406363a5fe457db4d22bb55c2dcf40d8aad285eaf4c05a05768b68",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/c857c199a1406363a5fe457db4d22bb55c2dcf40d8aad285eaf4c05a05768b68"
     }
   ]
 }
