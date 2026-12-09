@@ -1,8 +1,8 @@
 {
-  "version": "0.2.37",
+  "version": "0.2.38",
   "minApk": "0.2.0",
-  "date": "2026-12-09T11:34:27.397Z",
-  "notes": "👤 Profilo ridisegnato come nel disegno: avatar tondo, nome staccato dal bordo, livello rosso sopra la barra esperienza\n🏠 Pulsanti in alto a destra e pallino patch più piccoli, nome del comandante centrato, tolti per ora i pulsanti in basso\n📜 Note di patch con una sola numerazione: le ultime 3 versioni con data",
+  "date": "2026-12-09T11:36:55.836Z",
+  "notes": "🔑 L'admin resta collegato anche dopo aver chiuso l'app, fino a \"Esci\"\n☁️ I progressi si sincronizzano da soli con il cloud: ogni minuto nel menu e quando chiudi l'app",
   "files": [
     {
       "file_name": "assets/adam-DlLDOP8Q.glb",
@@ -100,14 +100,14 @@
       "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/aa2d1a67bdf72082dae4710238b0b1ff0b7ce12c4ce52215ff2ab5c1716971dc"
     },
     {
-      "file_name": "assets/index-DJ-dlo5W.js",
-      "file_hash": "895a9d8aea5a2aec1f762fa884a66b109a05ce4e45d7d82488830ba002352fbb",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/895a9d8aea5a2aec1f762fa884a66b109a05ce4e45d7d82488830ba002352fbb"
-    },
-    {
       "file_name": "assets/index-DUmCCS6y.css",
       "file_hash": "0628f70cf6300b412135ff69905568d0f9353216e7eaa0c7d40268b07783b92a",
       "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/0628f70cf6300b412135ff69905568d0f9353216e7eaa0c7d40268b07783b92a"
+    },
+    {
+      "file_name": "assets/index-DhM8rmSh.js",
+      "file_hash": "1e5a255dd16c86f2b4ab6102fd920fc1dead73359824a472df162dd9cd5fa0c0",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/1e5a255dd16c86f2b4ab6102fd920fc1dead73359824a472df162dd9cd5fa0c0"
     },
     {
       "file_name": "assets/leaf-B6S7ollo.glb",
@@ -190,9 +190,9 @@
       "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/78ba34e3b921706d542413ff005e12f1ba8dfb450cfd5205287ecc4bc3e6a239"
     },
     {
-      "file_name": "assets/web-Bxh6UOmo.js",
-      "file_hash": "28832b106b70db093e1bcae6c123857d1cd3bb8a96166cefee7e5c41403c8107",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/28832b106b70db093e1bcae6c123857d1cd3bb8a96166cefee7e5c41403c8107"
+      "file_name": "assets/web-BnJQEdC_.js",
+      "file_hash": "ea3bfbdffb66fb65fd18ca4336840e88eadb96c989af85badee5557b907336ef",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/ea3bfbdffb66fb65fd18ca4336840e88eadb96c989af85badee5557b907336ef"
     },
     {
       "file_name": "assets/wonder-B0HKbRAx.glb",
@@ -206,8 +206,8 @@
     },
     {
       "file_name": "index.html",
-      "file_hash": "098e815940865eaca1056ed9799b510421e33e6e3f178bcbfc8d9176c3b98a10",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/098e815940865eaca1056ed9799b510421e33e6e3f178bcbfc8d9176c3b98a10"
+      "file_hash": "4fa4905a5543c7ff4dc04daa8aa862822db4ec2ea7537182bd01cd9a78500151",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/4fa4905a5543c7ff4dc04daa8aa862822db4ec2ea7537182bd01cd9a78500151"
     }
   ]
 }
