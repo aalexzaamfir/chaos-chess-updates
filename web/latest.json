@@ -1,8 +1,8 @@
 {
-  "version": "0.2.31",
+  "version": "0.2.32",
   "minApk": "0.2.0",
-  "date": "2026-12-08T23:13:11.455Z",
-  "notes": "Interfaccia in partita ancora più fedele al design: menu laterali alla distanza giusta dai bordi, tendina delle sinergie lunga, lista giocatori più larga e tasti con le misure esatte.\nHome ridisegnata nello stile dell'HUD: pillole di vetro per profilo e valute, banner eventi con titolo dentro, barra XP leggibile, pulsanti più chiari e barra inferiore rifatta.\nNuove abilità per 16 eroi, con effetti di fuoco e ghiaccio: esplosioni con bruciatura, congelamenti, frecce infuocate o gelide e scudi.\nLa foto profilo ora la vedono tutti i giocatori (nelle partite online e nelle liste).\nDue nuovi bordi avatar animati, Anello Infernale e Gelo Eterno, che l'admin può regalare.\nGestionale riordinato: menu a gruppi e ricerca.",
+  "date": "2026-12-09T09:05:50.048Z",
+  "notes": "Colpi per stella di Vexana e Wonder: ora le liste per stella di colpi e danno vengono davvero lette (Wonder a 3★ più forte).",
   "files": [
     {
       "file_name": "assets/adam-DlLDOP8Q.glb",
@@ -90,14 +90,14 @@
       "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/aa2d1a67bdf72082dae4710238b0b1ff0b7ce12c4ce52215ff2ab5c1716971dc"
     },
     {
+      "file_name": "assets/index-CP2QPGLo.js",
+      "file_hash": "b60ad3ce842ef36fb0a65f58f9e2658a5f63f33f8ef919ba7cba8e6f557cb658",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/b60ad3ce842ef36fb0a65f58f9e2658a5f63f33f8ef919ba7cba8e6f557cb658"
+    },
+    {
       "file_name": "assets/index-DDnl6Ced.css",
       "file_hash": "83aebe164dbf979d0fc92290b770602d9529dd39a4497c82ac3c564e88c88766",
       "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/83aebe164dbf979d0fc92290b770602d9529dd39a4497c82ac3c564e88c88766"
-    },
-    {
-      "file_name": "assets/index-Dggfgwez.js",
-      "file_hash": "b2e0be0e9e5c7691f6ff9b49b6a86ab3df626c96e6206bf5b881cbfa26fe21ce",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/b2e0be0e9e5c7691f6ff9b49b6a86ab3df626c96e6206bf5b881cbfa26fe21ce"
     },
     {
       "file_name": "assets/leaf-B6S7ollo.glb",
@@ -180,9 +180,9 @@
       "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/78ba34e3b921706d542413ff005e12f1ba8dfb450cfd5205287ecc4bc3e6a239"
     },
     {
-      "file_name": "assets/web-CZnbUGcB.js",
-      "file_hash": "e686c07ba314c018d1cbcf77dc12989df556a5f6b7196a6211161f9ee23aa81d",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/e686c07ba314c018d1cbcf77dc12989df556a5f6b7196a6211161f9ee23aa81d"
+      "file_name": "assets/web-DGF4xhCg.js",
+      "file_hash": "276382785feed159b253c3056ae333a7a0190f4e4d183dfeac2712bd6da61b98",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/276382785feed159b253c3056ae333a7a0190f4e4d183dfeac2712bd6da61b98"
     },
     {
       "file_name": "assets/wonder-B0HKbRAx.glb",
@@ -196,8 +196,8 @@
     },
     {
       "file_name": "index.html",
-      "file_hash": "08410e62af8aa0dcad9f76120527de58bdb5789d9700e70610bd8f4244071e98",
-      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/08410e62af8aa0dcad9f76120527de58bdb5789d9700e70610bd8f4244071e98"
+      "file_hash": "d1678584c98d0a8bc2a73fdabd80abff6aec66546ba02ec4d9eba77cba19ea9e",
+      "download_url": "https://raw.githubusercontent.com/aalexzaamfir/chaos-chess-updates/main/web/files/d1678584c98d0a8bc2a73fdabd80abff6aec66546ba02ec4d9eba77cba19ea9e"
     }
   ]
 }
